@@ -1,0 +1,21 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Environment / Secrets (never commit API keys)
+.env
+.env.*
+*.key
+*.pem
+
+# Exported sticker packages / temporary files
+*_package.zip
+stickers_for_line.zip
+project_state.json
+tmp/
+temp/
